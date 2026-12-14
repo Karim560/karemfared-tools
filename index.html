@@ -80,6 +80,30 @@ h1 span:after{content:"";position:absolute;inset-inline-start:0;inset-inline-end
 .fade{position:fixed;bottom:0;left:0;right:0;height:76px;pointer-events:none;z-index:15;background:linear-gradient(transparent,rgba(10,10,11,.88) 65%,var(--bg))}
 .bar{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);width:calc(100% - 28px);max-width:452px;z-index:20;background:rgba(20,20,22,.92);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:1px solid var(--em);border-radius:14px;padding:11px 14px;display:flex;align-items:center;justify-content:center;gap:8px;font-size:13px;color:#fff;box-shadow:0 8px 24px rgba(0,0,0,.45);text-align:center}
 .bar .ic{flex:none}
+@media (min-width:900px){
+.g1{width:760px;height:620px;right:-160px;top:-160px;filter:blur(40px)}
+.g2{width:700px;height:640px;left:-180px;top:240px;filter:blur(44px)}
+.g3{width:780px;height:640px;right:-180px;bottom:-60px;filter:blur(44px)}
+.wrap{max-width:1120px;display:grid;grid-template-columns:auto 1fr;column-gap:24px;align-items:center}
+.top,.steps,.tabs,#list,.foot{grid-column:1/-1}
+.top,.sec,.foot{padding-inline:32px}
+.hero{padding:34px 0 10px;padding-inline:32px 0}
+.av{width:96px;height:96px}
+h1{font-size:34px}
+.sub{padding:24px 0 0;padding-inline:0 32px;font-size:15px;max-width:640px}
+.steps{padding:22px 32px 6px;gap:16px}
+.step{padding:16px 12px;font-size:14px;border-radius:14px}
+.step b{width:30px;height:30px;font-size:15px;margin-bottom:8px}
+.tabs{padding:14px 32px;justify-content:center;overflow-x:visible;margin-top:18px}
+.cat-sec{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding:0 32px 8px;scroll-margin-top:76px}
+.cat-sec .sec{grid-column:1/-1;padding:28px 0 2px}
+.cat-sec .card{margin:0}
+.foot{margin-top:34px}
+.bar{max-width:520px}
+}
+@media (min-width:1200px){
+.cat-sec{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
 </style>
 </head>
 <body>
