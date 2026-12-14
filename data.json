@@ -1,0 +1,429 @@
+{
+ "categories": [
+  {
+   "key": "montage",
+   "ar": "مونتاج",
+   "en": "Editing",
+   "tools": [
+    {
+     "slug": "shorty",
+     "date_ar": "11 ديسمبر",
+     "date_en": "Dec 11",
+     "title": "Shorty",
+     "title_en": "Shorty",
+     "desc_ar": "ريل عقارات كامل جوه Claude من غير برنامج مونتاج",
+     "desc_en": "A full real-estate reel inside Claude, no editing software",
+     "tags": [
+      "Claude",
+      "مونتاج"
+     ],
+     "url": "https://www.instagram.com/reel/Dg0FMfUAGkq/",
+     "cover": "img/shorty.jpg"
+    },
+    {
+     "slug": "four-skills",
+     "date_ar": "28 أكتوبر",
+     "date_en": "Oct 28",
+     "title": "4 سكيلز مونتاج",
+     "title_en": "4 Editing Skills",
+     "desc_ar": "4 سكيلز تخلي Claude يعمل مونتاج بدل برنامج المونتاج",
+     "desc_en": "4 skills that let Claude do the video editing for you",
+     "tags": [
+      "Claude",
+      "مونتاج"
+     ],
+     "url": "https://www.instagram.com/reel/DfCU-kDOpee/",
+     "cover": "img/four-skills.jpg"
+    },
+    {
+     "slug": "reel-studio-install",
+     "date_ar": "25 أكتوبر",
+     "date_en": "Oct 25",
+     "title": "تسطيب Reel Studio",
+     "title_en": "Installing Reel Studio",
+     "desc_ar": "الخطوات الكاملة للمونتاج على Claude",
+     "desc_en": "The full steps to edit videos on Claude",
+     "tags": [
+      "Reel Studio",
+      "تسطيب"
+     ],
+     "url": "https://www.instagram.com/reel/De66bKWOOYm/",
+     "cover": "img/reel-studio-install.jpg"
+    },
+    {
+     "slug": "reel-studio",
+     "date_ar": "24 أكتوبر",
+     "date_en": "Oct 24",
+     "title": "Claude + Reel Studio",
+     "title_en": "Claude + Reel Studio",
+     "desc_ar": "أداة مونتاج بالـ AI على Claude من غير خبرة",
+     "desc_en": "An AI editing tool on Claude, no experience needed",
+     "tags": [
+      "Reel Studio",
+      "مونتاج"
+     ],
+     "url": "https://www.instagram.com/reel/De4h1uGMpBN/",
+     "cover": "img/reel-studio.jpg"
+    }
+   ]
+  },
+  {
+   "key": "motion",
+   "ar": "موشن",
+   "en": "Motion",
+   "tools": [
+    {
+     "slug": "motionforge",
+     "date_ar": "14 ديسمبر",
+     "date_en": "Dec 14",
+     "title": "motionforge",
+     "title_en": "motionforge",
+     "desc_ar": "100 ستايل موشن جرافيك لـ Claude ببلاش",
+     "desc_en": "100 free motion graphics styles for Claude",
+     "tags": [
+      "Claude",
+      "موشن"
+     ],
+     "url": "https://www.instagram.com/karemfared.ai/",
+     "cover": "img/motionforge.jpg",
+     "pending_url": true
+    },
+    {
+     "slug": "six-skills",
+     "date_ar": "24 نوفمبر",
+     "date_en": "Nov 24",
+     "title": "6 مهارات موشن في Claude",
+     "title_en": "6 Motion Skills in Claude",
+     "desc_ar": "6 أوامر تحوّل كلامك لموشن جرافيك",
+     "desc_en": "6 commands that turn your words into motion graphics",
+     "tags": [
+      "Claude",
+      "موشن"
+     ],
+     "url": "https://www.instagram.com/reel/DgITrV9Du3r/",
+     "cover": "img/six-skills.jpg"
+    },
+    {
+     "slug": "gmail-logo",
+     "date_ar": "22 نوفمبر",
+     "date_en": "Nov 22",
+     "title": "لوجو متحرك في Gmail",
+     "title_en": "Animated Gmail Logo",
+     "desc_ar": "لوجو متحرك يخلي إيميلك يبان في الإنبوكس",
+     "desc_en": "An animated logo that makes your email stand out in the inbox",
+     "tags": [
+      "Gemini",
+      "Gmail"
+     ],
+     "url": "https://www.instagram.com/reel/DgDDTBfjZi2/",
+     "cover": "img/gmail-logo.jpg"
+    },
+    {
+     "slug": "video-shotcraft",
+     "date_ar": "1 نوفمبر",
+     "date_en": "Nov 1",
+     "title": "video-shotcraft",
+     "title_en": "video-shotcraft",
+     "desc_ar": "بتحوّل Claude لأفتر إفكت: فيديو شاشة لأي موقع",
+     "desc_en": "Turns Claude into After Effects: screen videos for any site",
+     "tags": [
+      "Claude",
+      "أفتر إفكت"
+     ],
+     "url": "https://www.instagram.com/reel/DfNKV6bOXRl/",
+     "cover": "img/video-shotcraft.jpg"
+    }
+   ]
+  },
+  {
+   "key": "aivideo",
+   "ar": "AI فيديو",
+   "en": "AI Video",
+   "tools": [
+    {
+     "slug": "prompt-optimizer",
+     "date_ar": "19 نوفمبر",
+     "date_en": "Nov 19",
+     "title": "ماستر برومت",
+     "title_en": "Master Prompt",
+     "desc_ar": "برومت يحسّن برومتاتك لـ Kling وVeo وSeedance",
+     "desc_en": "A prompt that improves your prompts for Kling, Veo and Seedance",
+     "tags": [
+      "Kling",
+      "برومت"
+     ],
+     "url": "https://www.instagram.com/reel/Df729gDO7MW/",
+     "cover": "img/prompt-optimizer.jpg"
+    },
+    {
+     "slug": "genjutsu",
+     "date_ar": "3 نوفمبر",
+     "date_en": "Nov 3",
+     "title": "Genjutsu",
+     "title_en": "Genjutsu",
+     "desc_ar": "تحط نفسك مكان الشخص في أي تريند على Higgsfield",
+     "desc_en": "Put yourself in any trend with Face Swap on Higgsfield",
+     "tags": [
+      "Higgsfield",
+      "Face Swap"
+     ],
+     "url": "https://www.instagram.com/reel/DfSemznu5Aj/",
+     "cover": "img/genjutsu.jpg"
+    },
+    {
+     "slug": "katana",
+     "date_ar": "22 أكتوبر",
+     "date_en": "Oct 22",
+     "title": "Higgsfield Katana",
+     "title_en": "Higgsfield Katana",
+     "desc_ar": "موشن جرافيك بـ Claude وHiggsfield Katana",
+     "desc_en": "Motion graphics with Claude and Higgsfield Katana",
+     "tags": [
+      "Higgsfield",
+      "موشن"
+     ],
+     "url": "https://www.instagram.com/reel/DezP0uWMJqF/",
+     "cover": "img/katana.jpg"
+    },
+    {
+     "slug": "kling-omni",
+     "date_ar": "20 أكتوبر",
+     "date_en": "Oct 20",
+     "title": "Kling Omni Reference",
+     "title_en": "Kling Omni Reference",
+     "desc_ar": "من 20 صورة لفيديو كامل",
+     "desc_en": "From 20 images to a full video",
+     "tags": [
+      "Kling",
+      "فيديو"
+     ],
+     "url": "https://www.instagram.com/reel/DeuTVSyOuW7/",
+     "cover": "img/kling-omni.jpg"
+    },
+    {
+     "slug": "kling-4",
+     "date_ar": "19 أكتوبر",
+     "date_en": "Oct 19",
+     "title": "Kling 4.0",
+     "title_en": "Kling 4.0",
+     "desc_ar": "برومتات تجرب بيها Kling 4.0",
+     "desc_en": "Prompts to try out Kling 4.0",
+     "tags": [
+      "Kling",
+      "برومت"
+     ],
+     "url": "https://www.instagram.com/reel/DeruPTuuNT6/",
+     "cover": "img/kling-4.jpg"
+    }
+   ]
+  },
+  {
+   "key": "photo",
+   "ar": "صور",
+   "en": "Images",
+   "tools": [
+    {
+     "slug": "photoshop-ai",
+     "date_ar": "14 نوفمبر",
+     "date_en": "Nov 14",
+     "title": "5 أوامر فوتوشوب",
+     "title_en": "5 Photoshop Prompts",
+     "desc_ar": "5 أوامر تعدّل بيها صورك على Claude أو ChatGPT",
+     "desc_en": "5 commands to edit your photos on Claude or ChatGPT",
+     "tags": [
+      "ChatGPT",
+      "صور"
+     ],
+     "url": "https://www.instagram.com/reel/Dfuof_GOPrp/",
+     "cover": "img/photoshop-ai.jpg"
+    },
+    {
+     "slug": "character-sheet",
+     "date_ar": "29 أكتوبر",
+     "date_en": "Oct 29",
+     "title": "Character Sheet",
+     "title_en": "Character Sheet",
+     "desc_ar": "تثبيت الشخصية في صور وفيديوهات الـ AI",
+     "desc_en": "Keep the same character across AI images and videos",
+     "tags": [
+      "Higgsfield",
+      "شخصية"
+     ],
+     "url": "https://www.instagram.com/reel/DfHpw_hOM0A/",
+     "cover": "img/character-sheet.jpg"
+    }
+   ]
+  },
+  {
+   "key": "sound",
+   "ar": "صوت",
+   "en": "Sound",
+   "tools": [
+    {
+     "slug": "voice-studio",
+     "date_ar": "30 نوفمبر",
+     "date_en": "Nov 30",
+     "title": "Voice Studio",
+     "title_en": "Voice Studio",
+     "desc_ar": "بديل ElevenLabs مجاني على جهازك مع Claude Code",
+     "desc_en": "A free ElevenLabs alternative on your PC with Claude Code",
+     "tags": [
+      "ElevenLabs",
+      "صوت"
+     ],
+     "url": "https://www.instagram.com/reel/DgXwg73hL5f/",
+     "cover": "img/voice-studio.jpg"
+    },
+    {
+     "slug": "xmp-sfx",
+     "date_ar": "26 نوفمبر",
+     "date_en": "Nov 26",
+     "title": "XMP SFX",
+     "title_en": "XMP SFX",
+     "desc_ar": "مكتبة مؤثرات صوتية جوه بريمير وأفتر إفكت",
+     "desc_en": "A sound effects library inside Premiere and After Effects",
+     "tags": [
+      "Premiere",
+      "مؤثرات"
+     ],
+     "url": "https://www.instagram.com/reel/DgNdRSAz0OY/",
+     "cover": "img/xmp-sfx.jpg"
+    },
+    {
+     "slug": "claude-sound",
+     "date_ar": "10 نوفمبر",
+     "date_en": "Nov 10",
+     "title": "Sound Design بـ Claude",
+     "title_en": "Sound Design with Claude",
+     "desc_ar": "3 أدوات لصوت أقوى في فيديوهاتك",
+     "desc_en": "3 tools for stronger sound in your videos",
+     "tags": [
+      "Claude",
+      "صوت"
+     ],
+     "url": "https://www.instagram.com/reel/DfkHP-Rux-L/",
+     "cover": "img/claude-sound.jpg"
+    }
+   ]
+  },
+  {
+   "key": "code",
+   "ar": "Claude Code",
+   "en": "Claude Code",
+   "tools": [
+    {
+     "slug": "agent-reach",
+     "date_ar": "6 ديسمبر",
+     "date_en": "Dec 6",
+     "title": "Agent Reach",
+     "title_en": "Agent Reach",
+     "desc_ar": "Claude Code يفهم يوتيوب وReddit وX من غير API مدفوع",
+     "desc_en": "Claude Code understands YouTube, Reddit and X with no paid API",
+     "tags": [
+      "Claude Code",
+      "GitHub"
+     ],
+     "url": "https://www.instagram.com/reel/DgnNOF5I1_n/",
+     "cover": "img/agent-reach.jpg"
+    },
+    {
+     "slug": "save-tokens",
+     "date_ar": "4 ديسمبر",
+     "date_en": "Dec 4",
+     "title": "4 إضافات توفير توكنز",
+     "title_en": "4 Token-Saving Add-ons",
+     "desc_ar": "توفير توكنز Claude Code بـ 4 إضافات مجانية",
+     "desc_en": "Save Claude Code tokens with 4 free add-ons",
+     "tags": [
+      "Claude Code",
+      "توكنز"
+     ],
+     "url": "https://www.instagram.com/reel/DgiDoZBR3ih/",
+     "cover": "img/save-tokens.jpg"
+    },
+    {
+     "slug": "insights",
+     "date_ar": "2 ديسمبر",
+     "date_en": "Dec 2",
+     "title": "أمر ‎/insights",
+     "title_en": "The /insights Command",
+     "desc_ar": "Claude Code يراجع شغلك ويحفظ القواعد في ذاكرته",
+     "desc_en": "Claude Code reviews your work and saves the rules to memory",
+     "tags": [
+      "Claude Code",
+      "ذاكرة"
+     ],
+     "url": "https://www.instagram.com/reel/Dgc6HJvBnQw/",
+     "cover": "img/insights.jpg"
+    },
+    {
+     "slug": "top-10",
+     "date_ar": "28 نوفمبر",
+     "date_en": "Nov 28",
+     "title": "أقوى 10 أدوات AI",
+     "title_en": "Top 10 AI Tools",
+     "desc_ar": "ترتيب 10 أدوات AI من 10 لـ 1 بالأسعار",
+     "desc_en": "10 AI tools ranked from 10 to 1, with prices",
+     "tags": [
+      "ChatGPT",
+      "أدوات AI"
+     ],
+     "url": "https://www.instagram.com/reel/DgSm2-9h3nP/",
+     "cover": "img/top-10.jpg"
+    }
+   ]
+  },
+  {
+   "key": "content",
+   "ar": "محتوى",
+   "en": "Content",
+   "tools": [
+    {
+     "slug": "content-plan",
+     "date_ar": "13 نوفمبر",
+     "date_en": "Nov 13",
+     "title": "خطة محتوى 30 يوم",
+     "title_en": "30-Day Content Plan",
+     "desc_ar": "خطة محتوى شهر كامل في جلسة واحدة",
+     "desc_en": "A full month of content planned in one session",
+     "tags": [
+      "ChatGPT",
+      "محتوى"
+     ],
+     "url": "https://www.instagram.com/reel/DfsXzc-MvZw/",
+     "cover": "img/content-plan.jpg"
+    },
+    {
+     "slug": "script-skill",
+     "date_ar": "18 نوفمبر",
+     "date_en": "Nov 18",
+     "title": "سكيل الاسكريبت",
+     "title_en": "Script Skill",
+     "desc_ar": "سكيل تخلي الـ AI يفكر قبل ما يكتب الاسكريبت",
+     "desc_en": "A skill that makes the AI think before writing your script",
+     "tags": [
+      "Claude",
+      "سكريبت"
+     ],
+     "url": "https://www.instagram.com/reel/Df5Hb1yObGW/",
+     "cover": "img/script-skill.jpg"
+    },
+    {
+     "slug": "council",
+     "date_ar": "18 نوفمبر",
+     "date_en": "Nov 18",
+     "title": "مجلس الخبراء",
+     "title_en": "Expert Council",
+     "desc_ar": "80 خبير على Claude يناقشوا فكرتك",
+     "desc_en": "80 experts on Claude debate your idea",
+     "tags": [
+      "Claude",
+      "أفكار"
+     ],
+     "url": "https://www.instagram.com/reel/Df5QMdRsRMp/",
+     "cover": "img/council.jpg"
+    }
+   ]
+  }
+ ]
+}

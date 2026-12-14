@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مكتبة أدوات كريم فريد</title>
+<meta name="description" content="مكتبة أدوات الذكاء الاصطناعي والمونتاج والموشن التي شرحها كريم فريد في ريلز إنستغرام مع ملفات الشرح والتشغيل.">
+<meta name="theme-color" content="#0A0A0B">
+<meta property="og:type" content="website">
+<meta property="og:title" content="مكتبة أدوات كريم فريد">
+<meta property="og:description" content="مكتبة أدوات الذكاء الاصطناعي والمونتاج والموشن التي شرحها كريم فريد في ريلز إنستغرام مع ملفات الشرح والتشغيل.">
+<meta property="og:image" content="img/karim.jpg">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='%23F0401F'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="base.css">
+<script src="icons.js"></script>
+<style>
+html{scroll-behavior:smooth}
+body{position:relative;z-index:0;min-height:100vh;overflow-x:clip}
+.bg{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:-1;direction:ltr}
+.g{position:absolute;border-radius:50%}
+.g1{width:380px;height:340px;right:-110px;top:-80px;background:radial-gradient(circle,rgba(240,64,31,.17) 0%,rgba(240,64,31,.08) 45%,transparent 72%);filter:blur(26px)}
+.g2{width:350px;height:350px;left:-120px;top:210px;background:radial-gradient(circle,rgba(240,64,31,.14) 0%,rgba(240,64,31,.06) 46%,transparent 72%);filter:blur(28px)}
+.g3{width:390px;height:370px;right:-120px;bottom:40px;background:radial-gradient(circle,rgba(240,64,31,.15) 0%,rgba(240,64,31,.07) 46%,transparent 72%);filter:blur(28px)}
+.grain{position:absolute;inset:0;opacity:.06;background-size:180px 180px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.wrap{max-width:480px;width:100%;margin:0 auto;position:relative}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:18px 20px 0}
+.top-right{display:flex;align-items:center;gap:8px;flex-shrink:0}
+.handle{color:var(--mut);font-size:12px;direction:ltr;text-decoration:none}
+.handle:hover{color:var(--w)}
+.tag{background:var(--em);color:#fff;font-size:11px;font-weight:700;padding:4px 10px;border-radius:4px;direction:ltr}
+.lang-btn{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;background:var(--panel);border:1px solid var(--line);color:var(--mut);font-family:inherit;font-size:11px;line-height:1.2;cursor:pointer;direction:ltr;transition:border-color .18s ease}
+.lang-btn:hover{border-color:rgba(240,64,31,.55)}
+.lang-btn .on{color:var(--w);font-weight:700}
+.lang-btn .sep{opacity:.45}
+.hero{padding:22px 20px 18px;display:flex;gap:14px;align-items:center}
+.av{width:64px;height:64px;border-radius:50%;object-fit:cover;object-position:center;border:2px solid var(--em);flex:none;display:block}
+h1{font-size:clamp(22px,6.2vw,27px);line-height:1.25;font-weight:700;min-width:0}
+h1 span{color:var(--em);position:relative;display:inline-block}
+h1 span:after{content:"";position:absolute;inset-inline-start:0;inset-inline-end:-4px;bottom:-3px;height:5px;background:var(--em);border-radius:6px;transform:skew(-14deg);opacity:.85}
+.sub{padding:0 20px;color:var(--mut);font-size:13.5px;line-height:1.75}
+.steps{display:flex;gap:8px;padding:16px 20px 4px}
+.step{flex:1;min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 8px;text-align:center;font-size:11.5px;line-height:1.5}
+.step b{display:flex;margin:0 auto 6px;width:24px;height:24px;border-radius:50%;background:var(--em);color:#fff;font-size:13px;align-items:center;justify-content:center}
+.tabs{position:sticky;top:0;z-index:18;display:flex;gap:8px;padding:12px 20px;margin-top:10px;overflow-x:auto;white-space:nowrap;scrollbar-width:none;-webkit-overflow-scrolling:touch;background:rgba(10,10,11,.84);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tabs::-webkit-scrollbar{display:none}
+.tab{display:inline-flex;align-items:center;gap:6px;padding:8px 12px;border-radius:999px;background:var(--panel);border:1px solid var(--line);color:var(--w);font-size:13px;text-decoration:none;flex:none;transition:background-color .18s ease,border-color .18s ease,color .18s ease}
+.tab:hover{border-color:rgba(240,64,31,.55)}
+.tab.on{background:var(--em);border-color:var(--em);color:#fff}
+.tab.on .ic{stroke:#fff}
+.tab-cnt{font-size:11px;line-height:1;padding:3px 6px;border-radius:999px;background:rgba(246,243,239,.08);color:var(--mut)}
+.tab.on .tab-cnt{background:rgba(255,255,255,.22);color:#fff}
+#list{padding-bottom:8px}
+.cat-sec{scroll-margin-top:66px}
+.sec{padding:22px 20px 6px;display:flex;align-items:center;gap:10px}
+.sec .badge{width:38px;height:38px;border-radius:50%;background:var(--panel);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;flex:none}
+.sec h2{font-size:20px;font-weight:700}
+.sec small{color:var(--mut);font-size:12px;margin-inline-start:auto}
+.card{margin:12px 20px 0;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:10px;display:flex;gap:12px;position:relative;transition:border-color .18s ease,transform .18s ease}
+.card.is-link{cursor:pointer}
+.card.is-link:hover{border-color:rgba(240,64,31,.55)}
+.card.is-link:active{transform:scale(.992)}
+.th{width:96px;height:170px;aspect-ratio:9/16;border-radius:10px;overflow:hidden;flex:none;position:relative;background:#1a1a1d}
+.th img{width:100%;height:100%;object-fit:cover;display:block}
+.th:after{content:"";position:absolute;inset:auto 0 0 0;height:40%;border-radius:0 0 10px 10px;background:linear-gradient(transparent,rgba(0,0,0,.6));pointer-events:none}
+.play{position:absolute;bottom:8px;right:8px;z-index:1;width:26px;height:26px;border-radius:50%;background:rgba(246,243,239,.9);display:flex;align-items:center;justify-content:center;direction:ltr}
+.play:before{content:"";border-left:8px solid #0A0A0B;border-top:5px solid transparent;border-bottom:5px solid transparent;margin-left:3px}
+.bd{display:flex;flex-direction:column;flex:1;min-width:0;padding:4px 0}
+.date{color:var(--mut);font-size:11px}
+.bd h3{font-size:16px;margin:4px 0 4px;font-weight:700;overflow-wrap:break-word}
+.bd p{color:#D8D3CD;font-size:12.5px;line-height:1.65;overflow-wrap:break-word}
+.chips{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
+.chip{font-size:10.5px;color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:2px 9px}
+.cta{margin-top:auto;padding-top:10px;display:flex;align-items:center;justify-content:flex-start;gap:8px}
+.btn{background:var(--em);color:#fff;font-size:12.5px;font-weight:700;padding:8px 14px;border-radius:10px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.card-link::after{content:"";position:absolute;inset:0;border-radius:16px}
+.btn.muted{background:rgba(246,243,239,.07);border:1px solid var(--line);color:var(--mut);cursor:default}
+.foot{margin-top:26px;padding:22px 20px 88px;border-top:1px solid var(--line);color:var(--mut);font-size:12px;display:flex;justify-content:space-between;align-items:center;direction:ltr}
+.foot a{color:var(--mut);text-decoration:none}
+.foot a:hover{color:var(--w)}
+.fade{position:fixed;bottom:0;left:0;right:0;height:76px;pointer-events:none;z-index:15;background:linear-gradient(transparent,rgba(10,10,11,.88) 65%,var(--bg))}
+.bar{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);width:calc(100% - 28px);max-width:452px;z-index:20;background:rgba(20,20,22,.92);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:1px solid var(--em);border-radius:14px;padding:11px 14px;display:flex;align-items:center;justify-content:center;gap:8px;font-size:13px;color:#fff;box-shadow:0 8px 24px rgba(0,0,0,.45);text-align:center}
+.bar .ic{flex:none}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true">
+  <div class="g g1"></div>
+  <div class="g g2"></div>
+  <div class="g g3"></div>
+  <div class="grain"></div>
+</div>
+<div class="wrap">
+  <header class="top">
+    <a class="handle" href="https://www.instagram.com/karemfared.ai/" target="_blank" rel="noopener">@karemfared.ai</a>
+    <div class="top-right">
+      <button type="button" class="lang-btn" id="langToggle" aria-label="تغيير اللغة / Switch language">
+        <span data-l="ar" class="on">عربي</span><span class="sep">|</span><span data-l="en">EN</span>
+      </button>
+      <span class="tag">AI Tools</span>
+    </div>
+  </header>
+  <section class="hero">
+    <img class="av" src="img/karim.jpg" alt="كريم فريد" width="64" height="64">
+    <h1 id="heroTitle">مكتبة أدوات<br><span>كريم فريد</span></h1>
+  </section>
+  <p class="sub" id="introText">كل أداة هنا شرحتها في ريل. اكتب أي كومنت على الفيديو وتابع الصفحة، ويوصلك في الخاص PDF بطريقة التسطيب والتشغيل.</p>
+  <div class="steps" id="stepsRow">
+    <div class="step"><b>١</b><span>اختار الأداة</span></div>
+    <div class="step"><b>٢</b><span>علّق على الريل وتابع</span></div>
+    <div class="step"><b>٣</b><span>الـ PDF يوصلك في الخاص</span></div>
+  </div>
+  <nav class="tabs" id="tabs" aria-label="تصنيفات الأدوات"></nav>
+  <main id="list"></main>
+  <footer class="foot">
+    <a href="https://www.instagram.com/karemfared.ai/" target="_blank" rel="noopener">@karemfared.ai</a>
+    <span>2026</span>
+  </footer>
+</div>
+<div class="fade" aria-hidden="true"></div>
+<div class="bar">
+  <svg class="ic" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-7l-4.5 3.5V17H6a2 2 0 0 1-2-2Z"/><path d="M8.5 8.8h7M8.5 12.6h4.5"/></svg>
+  <span id="barText">أي كومنت على الفيديو = PDF في الخاص</span>
+</div>
+
+<script type="application/json" id="data">
+{
+ "categories": [
+  {
+   "key": "montage",
+   "ar": "مونتاج",
+   "en": "Editing",
+   "tools": [
+    {
+     "slug": "shorty",
+     "date_ar": "11 ديسمبر",
+     "date_en": "Dec 11",
+     "title": "Shorty",
+     "title_en": "Shorty",
+     "desc_ar": "ريل عقارات كامل جوه Claude من غير برنامج مونتاج",
+     "desc_en": "A full real-estate reel inside Claude, no editing software",
+     "tags": [
+      "Claude",
+      "مونتاج"
+     ],
+     "url": "https://www.instagram.com/reel/Dg0FMfUAGkq/",
+     "cover": "img/shorty.jpg"
+    },
+    {
+     "slug": "four-skills",
+     "date_ar": "28 أكتوبر",
+     "date_en": "Oct 28",
+     "title": "4 سكيلز مونتاج",
+     "title_en": "4 Editing Skills",
+     "desc_ar": "4 سكيلز تخلي Claude يعمل مونتاج بدل برنامج المونتاج",
+     "desc_en": "4 skills that let Claude do the video editing for you",
+     "tags": [
+      "Claude",
+      "مونتاج"
+     ],
+     "url": "https://www.instagram.com/reel/DfCU-kDOpee/",
+     "cover": "img/four-skills.jpg"
+    },
+    {
+     "slug": "reel-studio-install",
+     "date_ar": "25 أكتوبر",
+     "date_en": "Oct 25",
+     "title": "تسطيب Reel Studio",
+     "title_en": "Installing Reel Studio",
+     "desc_ar": "الخطوات الكاملة للمونتاج على Claude",
+     "desc_en": "The full steps to edit videos on Claude",
+     "tags": [
+      "Reel Studio",
+      "تسطيب"
+     ],
+     "url": "https://www.instagram.com/reel/De66bKWOOYm/",
+     "cover": "img/reel-studio-install.jpg"
+    },
+    {
+     "slug": "reel-studio",
+     "date_ar": "24 أكتوبر",
+     "date_en": "Oct 24",
+     "title": "Claude + Reel Studio",
+     "title_en": "Claude + Reel Studio",
+     "desc_ar": "أداة مونتاج بالـ AI على Claude من غير خبرة",
+     "desc_en": "An AI editing tool on Claude, no experience needed",
+     "tags": [
+      "Reel Studio",
+      "مونتاج"
+     ],
+     "url": "https://www.instagram.com/reel/De4h1uGMpBN/",
+     "cover": "img/reel-studio.jpg"
+    }
+   ]
+  },
+  {
+   "key": "motion",
+   "ar": "موشن",
+   "en": "Motion",
+   "tools": [
+    {
+     "slug": "motionforge",
+     "date_ar": "14 ديسمبر",
+     "date_en": "Dec 14",
+     "title": "motionforge",
+     "title_en": "motionforge",
+     "desc_ar": "100 ستايل موشن جرافيك لـ Claude ببلاش",
+     "desc_en": "100 free motion graphics styles for Claude",
+     "tags": [
+      "Claude",
+      "موشن"
+     ],
+     "url": "https://www.instagram.com/karemfared.ai/",
+     "cover": "img/motionforge.jpg",
+     "pending_url": true
+    },
+    {
+     "slug": "six-skills",
+     "date_ar": "24 نوفمبر",
+     "date_en": "Nov 24",
+     "title": "6 مهارات موشن في Claude",
+     "title_en": "6 Motion Skills in Claude",
+     "desc_ar": "6 أوامر تحوّل كلامك لموشن جرافيك",
+     "desc_en": "6 commands that turn your words into motion graphics",
+     "tags": [
+      "Claude",
+      "موشن"
+     ],
+     "url": "https://www.instagram.com/reel/DgITrV9Du3r/",
+     "cover": "img/six-skills.jpg"
+    },
+    {
+     "slug": "gmail-logo",
+     "date_ar": "22 نوفمبر",
+     "date_en": "Nov 22",
+     "title": "لوجو متحرك في Gmail",
+     "title_en": "Animated Gmail Logo",
+     "desc_ar": "لوجو متحرك يخلي إيميلك يبان في الإنبوكس",
+     "desc_en": "An animated logo that makes your email stand out in the inbox",
+     "tags": [
+      "Gemini",
+      "Gmail"
+     ],
+     "url": "https://www.instagram.com/reel/DgDDTBfjZi2/",
+     "cover": "img/gmail-logo.jpg"
+    },
+    {
+     "slug": "video-shotcraft",
+     "date_ar": "1 نوفمبر",
+     "date_en": "Nov 1",
+     "title": "video-shotcraft",
+     "title_en": "video-shotcraft",
+     "desc_ar": "بتحوّل Claude لأفتر إفكت: فيديو شاشة لأي موقع",
+     "desc_en": "Turns Claude into After Effects: screen videos for any site",
+     "tags": [
+      "Claude",
+      "أفتر إفكت"
+     ],
+     "url": "https://www.instagram.com/reel/DfNKV6bOXRl/",
+     "cover": "img/video-shotcraft.jpg"
+    }
+   ]
+  },
+  {
+   "key": "aivideo",
+   "ar": "AI فيديو",
+   "en": "AI Video",
+   "tools": [
+    {
+     "slug": "prompt-optimizer",
+     "date_ar": "19 نوفمبر",
+     "date_en": "Nov 19",
+     "title": "ماستر برومت",
+     "title_en": "Master Prompt",
+     "desc_ar": "برومت يحسّن برومتاتك لـ Kling وVeo وSeedance",
+     "desc_en": "A prompt that improves your prompts for Kling, Veo and Seedance",
+     "tags": [
+      "Kling",
+      "برومت"
+     ],
+     "url": "https://www.instagram.com/reel/Df729gDO7MW/",
+     "cover": "img/prompt-optimizer.jpg"
+    },
+    {
+     "slug": "genjutsu",
+     "date_ar": "3 نوفمبر",
+     "date_en": "Nov 3",
+     "title": "Genjutsu",
+     "title_en": "Genjutsu",
+     "desc_ar": "تحط نفسك مكان الشخص في أي تريند على Higgsfield",
+     "desc_en": "Put yourself in any trend with Face Swap on Higgsfield",
+     "tags": [
+      "Higgsfield",
+      "Face Swap"
+     ],
+     "url": "https://www.instagram.com/reel/DfSemznu5Aj/",
+     "cover": "img/genjutsu.jpg"
+    },
+    {
+     "slug": "katana",
+     "date_ar": "22 أكتوبر",
+     "date_en": "Oct 22",
+     "title": "Higgsfield Katana",
+     "title_en": "Higgsfield Katana",
+     "desc_ar": "موشن جرافيك بـ Claude وHiggsfield Katana",
+     "desc_en": "Motion graphics with Claude and Higgsfield Katana",
+     "tags": [
+      "Higgsfield",
+      "موشن"
+     ],
+     "url": "https://www.instagram.com/reel/DezP0uWMJqF/",
+     "cover": "img/katana.jpg"
+    },
+    {
+     "slug": "kling-omni",
+     "date_ar": "20 أكتوبر",
+     "date_en": "Oct 20",
+     "title": "Kling Omni Reference",
+     "title_en": "Kling Omni Reference",
+     "desc_ar": "من 20 صورة لفيديو كامل",
+     "desc_en": "From 20 images to a full video",
+     "tags": [
+      "Kling",
+      "فيديو"
+     ],
+     "url": "https://www.instagram.com/reel/DeuTVSyOuW7/",
+     "cover": "img/kling-omni.jpg"
+    },
+    {
+     "slug": "kling-4",
+     "date_ar": "19 أكتوبر",
+     "date_en": "Oct 19",
+     "title": "Kling 4.0",
+     "title_en": "Kling 4.0",
+     "desc_ar": "برومتات تجرب بيها Kling 4.0",
+     "desc_en": "Prompts to try out Kling 4.0",
+     "tags": [
+      "Kling",
+      "برومت"
+     ],
+     "url": "https://www.instagram.com/reel/DeruPTuuNT6/",
+     "cover": "img/kling-4.jpg"
+    }
+   ]
+  },
+  {
+   "key": "photo",
+   "ar": "صور",
+   "en": "Images",
+   "tools": [
+    {
+     "slug": "photoshop-ai",
+     "date_ar": "14 نوفمبر",
+     "date_en": "Nov 14",
+     "title": "5 أوامر فوتوشوب",
+     "title_en": "5 Photoshop Prompts",
+     "desc_ar": "5 أوامر تعدّل بيها صورك على Claude أو ChatGPT",
+     "desc_en": "5 commands to edit your photos on Claude or ChatGPT",
+     "tags": [
+      "ChatGPT",
+      "صور"
+     ],
+     "url": "https://www.instagram.com/reel/Dfuof_GOPrp/",
+     "cover": "img/photoshop-ai.jpg"
+    },
+    {
+     "slug": "character-sheet",
+     "date_ar": "29 أكتوبر",
+     "date_en": "Oct 29",
+     "title": "Character Sheet",
+     "title_en": "Character Sheet",
+     "desc_ar": "تثبيت الشخصية في صور وفيديوهات الـ AI",
+     "desc_en": "Keep the same character across AI images and videos",
+     "tags": [
+      "Higgsfield",
+      "شخصية"
+     ],
+     "url": "https://www.instagram.com/reel/DfHpw_hOM0A/",
+     "cover": "img/character-sheet.jpg"
+    }
+   ]
+  },
+  {
+   "key": "sound",
+   "ar": "صوت",
+   "en": "Sound",
+   "tools": [
+    {
+     "slug": "voice-studio",
+     "date_ar": "30 نوفمبر",
+     "date_en": "Nov 30",
+     "title": "Voice Studio",
+     "title_en": "Voice Studio",
+     "desc_ar": "بديل ElevenLabs مجاني على جهازك مع Claude Code",
+     "desc_en": "A free ElevenLabs alternative on your PC with Claude Code",
+     "tags": [
+      "ElevenLabs",
+      "صوت"
+     ],
+     "url": "https://www.instagram.com/reel/DgXwg73hL5f/",
+     "cover": "img/voice-studio.jpg"
+    },
+    {
+     "slug": "xmp-sfx",
+     "date_ar": "26 نوفمبر",
+     "date_en": "Nov 26",
+     "title": "XMP SFX",
+     "title_en": "XMP SFX",
+     "desc_ar": "مكتبة مؤثرات صوتية جوه بريمير وأفتر إفكت",
+     "desc_en": "A sound effects library inside Premiere and After Effects",
+     "tags": [
+      "Premiere",
+      "مؤثرات"
+     ],
+     "url": "https://www.instagram.com/reel/DgNdRSAz0OY/",
+     "cover": "img/xmp-sfx.jpg"
+    },
+    {
+     "slug": "claude-sound",
+     "date_ar": "10 نوفمبر",
+     "date_en": "Nov 10",
+     "title": "Sound Design بـ Claude",
+     "title_en": "Sound Design with Claude",
+     "desc_ar": "3 أدوات لصوت أقوى في فيديوهاتك",
+     "desc_en": "3 tools for stronger sound in your videos",
+     "tags": [
+      "Claude",
+      "صوت"
+     ],
+     "url": "https://www.instagram.com/reel/DfkHP-Rux-L/",
+     "cover": "img/claude-sound.jpg"
+    }
+   ]
+  },
+  {
+   "key": "code",
+   "ar": "Claude Code",
+   "en": "Claude Code",
+   "tools": [
+    {
+     "slug": "agent-reach",
+     "date_ar": "6 ديسمبر",
+     "date_en": "Dec 6",
+     "title": "Agent Reach",
+     "title_en": "Agent Reach",
+     "desc_ar": "Claude Code يفهم يوتيوب وReddit وX من غير API مدفوع",
+     "desc_en": "Claude Code understands YouTube, Reddit and X with no paid API",
+     "tags": [
+      "Claude Code",
+      "GitHub"
+     ],
+     "url": "https://www.instagram.com/reel/DgnNOF5I1_n/",
+     "cover": "img/agent-reach.jpg"
+    },
+    {
+     "slug": "save-tokens",
+     "date_ar": "4 ديسمبر",
+     "date_en": "Dec 4",
+     "title": "4 إضافات توفير توكنز",
+     "title_en": "4 Token-Saving Add-ons",
+     "desc_ar": "توفير توكنز Claude Code بـ 4 إضافات مجانية",
+     "desc_en": "Save Claude Code tokens with 4 free add-ons",
+     "tags": [
+      "Claude Code",
+      "توكنز"
+     ],
+     "url": "https://www.instagram.com/reel/DgiDoZBR3ih/",
+     "cover": "img/save-tokens.jpg"
+    },
+    {
+     "slug": "insights",
+     "date_ar": "2 ديسمبر",
+     "date_en": "Dec 2",
+     "title": "أمر ‎/insights",
+     "title_en": "The /insights Command",
+     "desc_ar": "Claude Code يراجع شغلك ويحفظ القواعد في ذاكرته",
+     "desc_en": "Claude Code reviews your work and saves the rules to memory",
+     "tags": [
+      "Claude Code",
+      "ذاكرة"
+     ],
+     "url": "https://www.instagram.com/reel/Dgc6HJvBnQw/",
+     "cover": "img/insights.jpg"
+    },
+    {
+     "slug": "top-10",
+     "date_ar": "28 نوفمبر",
+     "date_en": "Nov 28",
+     "title": "أقوى 10 أدوات AI",
+     "title_en": "Top 10 AI Tools",
+     "desc_ar": "ترتيب 10 أدوات AI من 10 لـ 1 بالأسعار",
+     "desc_en": "10 AI tools ranked from 10 to 1, with prices",
+     "tags": [
+      "ChatGPT",
+      "أدوات AI"
+     ],
+     "url": "https://www.instagram.com/reel/DgSm2-9h3nP/",
+     "cover": "img/top-10.jpg"
+    }
+   ]
+  },
+  {
+   "key": "content",
+   "ar": "محتوى",
+   "en": "Content",
+   "tools": [
+    {
+     "slug": "content-plan",
+     "date_ar": "13 نوفمبر",
+     "date_en": "Nov 13",
+     "title": "خطة محتوى 30 يوم",
+     "title_en": "30-Day Content Plan",
+     "desc_ar": "خطة محتوى شهر كامل في جلسة واحدة",
+     "desc_en": "A full month of content planned in one session",
+     "tags": [
+      "ChatGPT",
+      "محتوى"
+     ],
+     "url": "https://www.instagram.com/reel/DfsXzc-MvZw/",
+     "cover": "img/content-plan.jpg"
+    },
+    {
+     "slug": "script-skill",
+     "date_ar": "18 نوفمبر",
+     "date_en": "Nov 18",
+     "title": "سكيل الاسكريبت",
+     "title_en": "Script Skill",
+     "desc_ar": "سكيل تخلي الـ AI يفكر قبل ما يكتب الاسكريبت",
+     "desc_en": "A skill that makes the AI think before writing your script",
+     "tags": [
+      "Claude",
+      "سكريبت"
+     ],
+     "url": "https://www.instagram.com/reel/Df5Hb1yObGW/",
+     "cover": "img/script-skill.jpg"
+    },
+    {
+     "slug": "council",
+     "date_ar": "18 نوفمبر",
+     "date_en": "Nov 18",
+     "title": "مجلس الخبراء",
+     "title_en": "Expert Council",
+     "desc_ar": "80 خبير على Claude يناقشوا فكرتك",
+     "desc_en": "80 experts on Claude debate your idea",
+     "tags": [
+      "Claude",
+      "أفكار"
+     ],
+     "url": "https://www.instagram.com/reel/Df5QMdRsRMp/",
+     "cover": "img/council.jpg"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<script>
+(() => {
+  const STORAGE_KEY = "kf_tools_lang";
+  const UI = {
+    ar: {
+      docTitle: "مكتبة أدوات كريم فريد",
+      titleTop: "مكتبة أدوات",
+      titleEm: "كريم فريد",
+      avatarAlt: "كريم فريد",
+      intro: "كل أداة هنا شرحتها في ريل. اكتب أي كومنت على الفيديو وتابع الصفحة، ويوصلك في الخاص PDF بطريقة التسطيب والتشغيل.",
+      steps: [
+        ["١", "اختار الأداة"],
+        ["٢", "علّق على الريل وتابع"],
+        ["٣", "الـ PDF يوصلك في الخاص"]
+      ],
+      watch: "شوف الفيديو",
+      soon: "قريباً",
+      bar: "أي كومنت على الفيديو = PDF في الخاص",
+      tabsLabel: "تصنيفات الأدوات",
+      count: n => n === 1 ? "أداة" : n === 2 ? "أداتين" : (n >= 3 && n <= 10 ? `${n} أدوات` : `${n} أداة`)
+    },
+    en: {
+      docTitle: "Karim Fared's AI Tools Library",
+      titleTop: "Karim Fared's",
+      titleEm: "AI Tools Library",
+      avatarAlt: "Karim Fared",
+      intro: "Every tool here has its own reel. Comment anything on the video and follow the page, and the setup & usage PDF lands in your DMs.",
+      steps: [
+        ["1", "Pick a tool"],
+        ["2", "Comment on the reel & follow"],
+        ["3", "Get the PDF in your DMs"]
+      ],
+      watch: "Watch the reel",
+      soon: "Soon",
+      bar: "Any comment on the reel = PDF in your DMs",
+      tabsLabel: "Tool categories",
+      count: n => n === 1 ? "1 tool" : `${n} tools`
+    }
+  };
+
+  const TAG_EN = {
+    "مونتاج": "Editing",
+    "تسطيب": "Setup",
+    "موشن": "Motion",
+    "أفتر إفكت": "After Effects",
+    "برومت": "Prompts",
+    "فيديو": "Video",
+    "صور": "Images",
+    "شخصية": "Character",
+    "صوت": "Sound",
+    "مؤثرات": "SFX",
+    "توكنز": "Tokens",
+    "ذاكرة": "Memory",
+    "أدوات AI": "AI Tools",
+    "محتوى": "Content",
+    "سكريبت": "Script",
+    "أفكار": "Ideas"
+  };
+
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    "\"": "&quot;",
+    "'": "&#39;"
+  }[c]));
+
+  function readSavedLang() {
+    try {
+      const v = localStorage.getItem(STORAGE_KEY);
+      return v === "en" ? "en" : "ar";
+    } catch (_) {
+      return "ar";
+    }
+  }
+
+  function saveLang(l) {
+    try { localStorage.setItem(STORAGE_KEY, l); } catch (_) {}
+  }
+
+  let lang = readSavedLang();
+  let appData = JSON.parse(document.getElementById("data").textContent);
+  let activeKey = appData.categories[0]?.key || "";
+  let scrollLockUntil = 0;
+  let observer = null;
+
+  const tabsEl = document.getElementById("tabs");
+  const listEl = document.getElementById("list");
+  const langToggle = document.getElementById("langToggle");
+
+  function setActiveTab(key, scrollStrip = true) {
+    if (!key) return;
+    activeKey = key;
+    const tabs = tabsEl.querySelectorAll(".tab");
+    let targetTab = null;
+    tabs.forEach(t => {
+      const on = t.dataset.key === key;
+      t.classList.toggle("on", on);
+      if (on) {
+        t.setAttribute("aria-current", "true");
+        targetTab = t;
+      } else {
+        t.removeAttribute("aria-current");
+      }
+    });
+    if (scrollStrip && targetTab) {
+      const tabsRect = tabsEl.getBoundingClientRect();
+      const tabRect = targetTab.getBoundingClientRect();
+      const delta = (tabRect.left + tabRect.width / 2) - (tabsRect.left + tabsRect.width / 2);
+      if (Math.abs(delta) > 2) {
+        tabsEl.scrollBy({ left: delta, behavior: "smooth" });
+      }
+    }
+  }
+
+  function applyStaticUI() {
+    const t = UI[lang];
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === "en" ? "ltr" : "rtl";
+    document.title = t.docTitle;
+
+    const av = document.querySelector(".av");
+    if (av) av.alt = t.avatarAlt;
+
+    document.getElementById("heroTitle").innerHTML = `${esc(t.titleTop)}<br><span>${esc(t.titleEm)}</span>`;
+    document.getElementById("introText").textContent = t.intro;
+    document.getElementById("stepsRow").innerHTML = t.steps
+      .map(([num, label]) => `<div class="step"><b>${esc(num)}</b><span>${esc(label)}</span></div>`)
+      .join("");
+    document.getElementById("barText").textContent = t.bar;
+    tabsEl.setAttribute("aria-label", t.tabsLabel);
+
+    langToggle.querySelectorAll("[data-l]").forEach(el => {
+      el.classList.toggle("on", el.dataset.l === lang);
+    });
+  }
+
+  function renderCatalog() {
+    const t = UI[lang];
+    const cats = appData.categories || [];
+    if (!cats.some(c => c.key === activeKey) && cats[0]) {
+      activeKey = cats[0].key;
+    }
+
+    tabsEl.innerHTML = cats.map(c => {
+      const name = lang === "en" ? c.en : c.ar;
+      const n = (c.tools || []).length;
+      const isOn = c.key === activeKey;
+      return `<a class="tab${isOn ? " on" : ""}" href="#${esc(c.key)}" data-key="${esc(c.key)}"${isOn ? ' aria-current="true"' : ""}>${window.icon ? window.icon(c.key, 15) : ""}<span>${esc(name)}</span><span class="tab-cnt">${n}</span></a>`;
+    }).join("");
+
+    listEl.innerHTML = cats.map(c => {
+      const name = lang === "en" ? c.en : c.ar;
+      const tools = c.tools || [];
+      const cardsHtml = tools.map(tool => {
+        const date = lang === "en" ? tool.date_en : tool.date_ar;
+        const desc = lang === "en" ? tool.desc_en : tool.desc_ar;
+        const tags = (tool.tags || []).map(tag => lang === "en" ? (TAG_EN[tag] || tag) : tag);
+        const pending = Boolean(tool.pending_url);
+        const cta = pending
+          ? `<span class="btn muted">${esc(t.soon)}</span>`
+          : `<a class="btn card-link" href="${esc(tool.url)}" target="_blank" rel="noopener">${esc(t.watch)}</a>`;
+
+        return `<article class="card${pending ? "" : " is-link"}">
+          <div class="th">
+            <img src="${esc(tool.cover)}" alt="${esc(lang === "en" ? (tool.title_en || tool.title) : tool.title)}" width="96" height="170" loading="lazy" decoding="async">
+            <span class="play" aria-hidden="true"></span>
+          </div>
+          <div class="bd">
+            <span class="date">${esc(date)}</span>
+            <h3>${esc(lang === "en" ? (tool.title_en || tool.title) : tool.title)}</h3>
+            <p>${esc(desc)}</p>
+            <div class="chips">${tags.map(tg => `<span class="chip">${esc(tg)}</span>`).join("")}</div>
+            <div class="cta">${cta}</div>
+          </div>
+        </article>`;
+      }).join("");
+
+      return `<section class="cat-sec" id="${esc(c.key)}" aria-labelledby="sec-${esc(c.key)}">
+        <div class="sec">
+          <span class="badge">${window.icon ? window.icon(c.key, 20) : ""}</span>
+          <h2 id="sec-${esc(c.key)}">${esc(name)}</h2>
+          <small>${esc(t.count(tools.length))}</small>
+        </div>
+        ${cardsHtml}
+      </section>`;
+    }).join("");
+
+    setupObserver();
+  }
+
+  function setupObserver() {
+    if (observer) observer.disconnect();
+    const sections = Array.from(listEl.querySelectorAll(".cat-sec"));
+    if (!sections.length || !("IntersectionObserver" in window)) return;
+
+    const visible = new Set();
+    observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) visible.add(entry.target.id);
+        else visible.delete(entry.target.id);
+      });
+      if (Date.now() < scrollLockUntil) return;
+      const firstVisible = sections.find(s => visible.has(s.id));
+      if (firstVisible && firstVisible.id !== activeKey) {
+        setActiveTab(firstVisible.id);
+      }
+    }, {
+      rootMargin: "-70px 0px -55% 0px",
+      threshold: 0
+    });
+
+    sections.forEach(s => observer.observe(s));
+  }
+
+  function scrollToAnchor(hash, smooth) {
+    const key = (hash || "").replace(/^#/, "");
+    if (!key) return false;
+    const target = document.getElementById(key);
+    if (!target) return false;
+    scrollLockUntil = Date.now() + (smooth ? 700 : 150);
+    setActiveTab(key);
+    target.scrollIntoView({ behavior: smooth ? "smooth" : "auto", block: "start" });
+    return true;
+  }
+
+  tabsEl.addEventListener("click", e => {
+    const tab = e.target.closest(".tab");
+    if (!tab) return;
+    e.preventDefault();
+    const key = tab.dataset.key;
+    if (!key) return;
+    try { history.replaceState(null, "", "#" + key); } catch (_) { location.hash = key; }
+    scrollToAnchor(key, true);
+  });
+
+  window.addEventListener("hashchange", () => {
+    scrollToAnchor(location.hash, true);
+  });
+
+  langToggle.addEventListener("click", () => {
+    lang = lang === "ar" ? "en" : "ar";
+    saveLang(lang);
+    applyStaticUI();
+    renderCatalog();
+    setActiveTab(activeKey, true);
+  });
+
+  applyStaticUI();
+  renderCatalog();
+
+  if (location.hash) {
+    scrollToAnchor(location.hash, false);
+  } else {
+    setActiveTab(activeKey, false);
+  }
+
+  if (location.protocol !== "file:") {
+    fetch("data.json")
+      .then(r => (r.ok ? r.json() : null))
+      .then(fresh => {
+        if (fresh && Array.isArray(fresh.categories) && JSON.stringify(fresh) !== JSON.stringify(appData)) {
+          appData = fresh;
+          renderCatalog();
+          setActiveTab(activeKey, false);
+        }
+      })
+      .catch(() => {});
+  }
+})();
+</script>
+</body>
+</html>

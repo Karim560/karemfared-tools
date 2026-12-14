@@ -1,0 +1,8 @@
+@font-face{font-family:Readex;src:url(fonts/ReadexPro-arabic-400.woff2) format("woff2");font-weight:400;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:Readex;src:url(fonts/ReadexPro-arabic-700.woff2) format("woff2");font-weight:700;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:Readex;src:url(fonts/ReadexPro-latin-400.woff2) format("woff2");font-weight:400}
+@font-face{font-family:Readex;src:url(fonts/ReadexPro-latin-700.woff2) format("woff2");font-weight:700}
+:root{--bg:#0A0A0B;--panel:#141416;--line:#232327;--w:#F6F3EF;--mut:#A39E98;--em:#F0401F;--em2:#C8301A}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--w);font-family:Readex,sans-serif}
+.ic{fill:none;stroke:var(--em);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
