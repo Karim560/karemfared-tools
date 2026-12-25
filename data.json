@@ -6,6 +6,21 @@
    "en": "Editing",
    "tools": [
     {
+     "slug": "five-edit-skills",
+     "date_ar": "19 ديسمبر",
+     "date_en": "Dec 19",
+     "title": "5 Skills للمونتاج",
+     "title_en": "5 Editing Skills",
+     "desc_ar": "5 Skills هيخلوا Claude مونتير كامل",
+     "desc_en": "5 skills that turn Claude into a full video editor",
+     "tags": [
+      "Claude",
+      "مونتاج"
+     ],
+     "url": "https://www.instagram.com/reel/DhI6hMkBcWH/",
+     "cover": "img/five-edit-skills.jpg"
+    },
+    {
      "slug": "shorty",
      "date_ar": "11 ديسمبر",
      "date_en": "Dec 11",
@@ -73,6 +88,21 @@
    "en": "Motion",
    "tools": [
     {
+     "slug": "motion-library-700",
+     "date_ar": "24 ديسمبر",
+     "date_en": "Dec 24",
+     "title": "مكتبة 700 فيديو موشن",
+     "title_en": "700 Motion Videos Library",
+     "desc_ar": "أكتر من 700 فيديو موشن معمولين بـ Claude ومعاهم البرومت",
+     "desc_en": "700+ motion videos made with Claude, each with its prompt",
+     "tags": [
+      "Claude",
+      "موشن"
+     ],
+     "url": "https://www.instagram.com/reel/DhVjhQntnlw/",
+     "cover": "img/motion-library-700.jpg"
+    },
+    {
      "slug": "motionforge",
      "date_ar": "14 ديسمبر",
      "date_en": "Dec 14",
@@ -84,9 +114,8 @@
       "Claude",
       "موشن"
      ],
-     "url": "https://www.instagram.com/karemfared.ai/",
-     "cover": "img/motionforge.jpg",
-     "pending_url": true
+     "url": "https://www.instagram.com/reel/Dg7zlbzS9zW/",
+     "cover": "img/motionforge.jpg"
     },
     {
      "slug": "six-skills",
@@ -140,6 +169,21 @@
    "ar": "AI فيديو",
    "en": "AI Video",
    "tools": [
+    {
+     "slug": "generative-media-skills",
+     "date_ar": "16 ديسمبر",
+     "date_en": "Dec 16",
+     "title": "Generative Media Skills",
+     "title_en": "Generative Media Skills",
+     "desc_ar": "بديل Higgsfield جوه Claude من غير اشتراك شهري",
+     "desc_en": "A Higgsfield alternative inside Claude, no monthly subscription",
+     "tags": [
+      "Claude",
+      "Higgsfield"
+     ],
+     "url": "https://www.instagram.com/reel/DhA9KrwNXvw/",
+     "cover": "img/generative-media-skills.jpg"
+    },
     {
      "slug": "prompt-optimizer",
      "date_ar": "19 نوفمبر",
@@ -311,6 +355,21 @@
    "ar": "Claude Code",
    "en": "Claude Code",
    "tools": [
+    {
+     "slug": "wifi-detective",
+     "date_ar": "22 ديسمبر",
+     "date_en": "Dec 22",
+     "title": "محقق النت البطيء",
+     "title_en": "Slow Wi-Fi Detective",
+     "desc_ar": "برومت يخلي Claude Code يكشف سبب بطء النت في البيت",
+     "desc_en": "A prompt that makes Claude Code find why your home internet is slow",
+     "tags": [
+      "Claude Code",
+      "برومت"
+     ],
+     "url": "https://www.instagram.com/reel/DhQZ_U-hayK/",
+     "cover": "img/wifi-detective.jpg"
+    },
     {
      "slug": "agent-reach",
      "date_ar": "6 ديسمبر",
