@@ -356,6 +356,21 @@
    "en": "Claude Code",
    "tools": [
     {
+     "slug": "local-skills",
+     "date_ar": "26 ديسمبر",
+     "date_en": "Dec 26",
+     "title": "Skills على جهازك",
+     "title_en": "Local Skills",
+     "desc_ar": "تسطّب الـ Skills على جهازك وتوفّر حصة Claude",
+     "desc_en": "Install skills on your PC and save your Claude quota",
+     "tags": [
+      "Claude Code",
+      "توكنز"
+     ],
+     "url": "https://www.instagram.com/reel/DhatGvnODye/",
+     "cover": "img/local-skills.jpg"
+    },
+    {
      "slug": "wifi-detective",
      "date_ar": "22 ديسمبر",
      "date_en": "Dec 22",

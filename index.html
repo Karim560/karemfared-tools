@@ -55,7 +55,7 @@ h1 span:after{content:"";position:absolute;inset-inline-start:0;inset-inline-end
 .sec .badge{width:38px;height:38px;border-radius:50%;background:var(--panel);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;flex:none}
 .sec h2{font-size:20px;font-weight:700}
 .sec small{color:var(--mut);font-size:12px;margin-inline-start:auto}
-.card{margin:12px 20px 0;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:10px;display:flex;gap:12px;position:relative;transition:border-color .18s ease,transform .18s ease}
+.card{margin:12px 20px 0;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:10px;display:flex;gap:12px;position:relative;transition:border-color .18s ease,transform .18s ease;scroll-margin-top:136px}
 .card.is-link{cursor:pointer}
 .card.is-link:hover{border-color:rgba(240,64,31,.55)}
 .card.is-link:active{transform:scale(.992)}
@@ -74,6 +74,23 @@ h1 span:after{content:"";position:absolute;inset-inline-start:0;inset-inline-end
 .btn{background:var(--em);color:#fff;font-size:12.5px;font-weight:700;padding:8px 14px;border-radius:10px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
 .card-link::after{content:"";position:absolute;inset:0;border-radius:16px}
 .btn.muted{background:rgba(246,243,239,.07);border:1px solid var(--line);color:var(--mut);cursor:default}
+.cta .btn{white-space:nowrap}
+.copy-btn{position:relative;z-index:2;align-self:stretch;flex:none;display:inline-flex;align-items:center;justify-content:center;gap:4px;padding:0 7px;border-radius:10px;background:transparent;border:1px solid var(--line);color:var(--mut);font-family:inherit;font-size:11px;white-space:nowrap;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation;transition:border-color .18s ease,color .18s ease}
+.copy-btn::after{content:"";position:absolute;inset:-6px 0}
+.copy-btn .ic{flex:none;stroke:currentColor}
+.copy-btn:hover{color:var(--w);border-color:rgba(240,64,31,.55)}
+.copy-btn.done{color:var(--em);border-color:var(--em)}
+.copy-txt{display:grid;justify-items:center}
+.copy-txt span{grid-area:1/1}
+.copy-txt .ok,.copy-btn.done .copy-txt .go{visibility:hidden}
+.copy-btn.done .copy-txt .ok{visibility:visible}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.card.is-link:has(.copy-btn:active){transform:none}
+#list .card.is-target{border-color:var(--em);box-shadow:0 0 0 1px rgba(240,64,31,.45),0 0 22px rgba(240,64,31,.3);animation:target-pulse 1.5s ease-out 1}
+@keyframes target-pulse{45%{box-shadow:0 0 0 3px rgba(240,64,31,.45),0 0 34px rgba(240,64,31,.55)}}
+@media (prefers-reduced-motion:reduce){#list .card.is-target{animation:none}}
+@media (max-width:374px){.cta{gap:5px}.cta .btn{padding-inline:8px}.copy-btn{gap:3px;padding:0 4px;font-size:10.5px}}
+@media (max-width:356px){.cta{gap:4px}.cta .btn{padding-inline:7px}.copy-txt{display:none}.copy-btn{width:40px}}
 .foot{margin-top:26px;padding:22px 20px 88px;border-top:1px solid var(--line);color:var(--mut);font-size:12px;display:flex;justify-content:space-between;align-items:center;direction:ltr}
 .foot a{color:var(--mut);text-decoration:none}
 .foot a:hover{color:var(--w)}
@@ -135,6 +152,7 @@ h1{font-size:34px}
   </div>
   <nav class="tabs" id="tabs" aria-label="تصنيفات الأدوات"></nav>
   <main id="list"></main>
+  <div class="sr-only" id="copyStatus" aria-live="polite"></div>
   <footer class="foot">
     <a href="https://www.instagram.com/karemfared.ai/" target="_blank" rel="noopener">@karemfared.ai</a>
     <span>2026</span>
@@ -505,6 +523,21 @@ h1{font-size:34px}
    "en": "Claude Code",
    "tools": [
     {
+     "slug": "local-skills",
+     "date_ar": "26 ديسمبر",
+     "date_en": "Dec 26",
+     "title": "Skills على جهازك",
+     "title_en": "Local Skills",
+     "desc_ar": "تسطّب الـ Skills على جهازك وتوفّر حصة Claude",
+     "desc_en": "Install skills on your PC and save your Claude quota",
+     "tags": [
+      "Claude Code",
+      "توكنز"
+     ],
+     "url": "https://www.instagram.com/reel/DhatGvnODye/",
+     "cover": "img/local-skills.jpg"
+    },
+    {
      "slug": "wifi-detective",
      "date_ar": "22 ديسمبر",
      "date_en": "Dec 22",
@@ -653,6 +686,8 @@ h1{font-size:34px}
       ],
       watch: "شوف الفيديو",
       soon: "قريباً",
+      copy: "نسخ الرابط",
+      copied: "تم النسخ",
       bar: "أي كومنت على الفيديو = PDF في الخاص",
       tabsLabel: "تصنيفات الأدوات",
       count: n => n === 1 ? "أداة" : n === 2 ? "أداتين" : (n >= 3 && n <= 10 ? `${n} أدوات` : `${n} أداة`)
@@ -670,6 +705,8 @@ h1{font-size:34px}
       ],
       watch: "Watch the reel",
       soon: "Soon",
+      copy: "Copy link",
+      copied: "Copied",
       bar: "Any comment on the reel = PDF in your DMs",
       tabsLabel: "Tool categories",
       count: n => n === 1 ? "1 tool" : `${n} tools`
@@ -719,7 +756,14 @@ h1{font-size:34px}
   let lang = readSavedLang();
   let appData = JSON.parse(document.getElementById("data").textContent);
   let activeKey = appData.categories[0]?.key || "";
-  let scrollLockUntil = 0;
+  const LIVE_URL = "https://karim560.github.io/karemfared-tools/";
+  let targetSlug = "";       // card named by the hash (highlighted)
+  let pendingHash = "";      // hash that matched nothing yet
+  let scrollState = "free";  // "moving" | "arrived" (both mute the observer) | "free"
+  let heldEl = null;
+  let holdTimer = 0;
+  let arrivedY = 0;
+  let needSync = false;
   let observer = null;
 
   const tabsEl = document.getElementById("tabs");
@@ -799,7 +843,10 @@ h1{font-size:34px}
           ? `<span class="btn muted">${esc(t.soon)}</span>`
           : `<a class="btn card-link" href="${esc(tool.url)}" target="_blank" rel="noopener">${esc(t.watch)}</a>`;
 
-        return `<article class="card${pending ? "" : " is-link"}">
+        const title = lang === "en" ? (tool.title_en || tool.title) : tool.title;
+        const copyBtn = `<button type="button" class="copy-btn" data-slug="${esc(tool.slug)}" aria-label="${esc(t.copy)}: ${esc(title)}"><svg class="ic" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 17H7A5 5 0 0 1 7 7h2M15 7h2a5 5 0 0 1 0 10h-2M8 12h8"/></svg><span class="copy-txt" aria-hidden="true"><span class="go">${esc(t.copy)}</span><span class="ok">${esc(t.copied)}</span></span></button>`;
+
+        return `<article class="card${pending ? "" : " is-link"}${tool.slug === targetSlug ? " is-target" : ""}" id="${esc(tool.slug)}">
           <div class="th">
             <img src="${esc(tool.cover)}" alt="${esc(lang === "en" ? (tool.title_en || tool.title) : tool.title)}" width="96" height="170" loading="lazy" decoding="async">
             <span class="play" aria-hidden="true"></span>
@@ -809,7 +856,7 @@ h1{font-size:34px}
             <h3>${esc(lang === "en" ? (tool.title_en || tool.title) : tool.title)}</h3>
             <p>${esc(desc)}</p>
             <div class="chips">${tags.map(tg => `<span class="chip">${esc(tg)}</span>`).join("")}</div>
-            <div class="cta">${cta}</div>
+            <div class="cta">${cta}${copyBtn}</div>
           </div>
         </article>`;
       }).join("");
@@ -838,7 +885,7 @@ h1{font-size:34px}
         if (entry.isIntersecting) visible.add(entry.target.id);
         else visible.delete(entry.target.id);
       });
-      if (Date.now() < scrollLockUntil) return;
+      if (scrollState !== "free") return;
       const firstVisible = sections.find(s => visible.has(s.id));
       if (firstVisible && firstVisible.id !== activeKey) {
         setActiveTab(firstVisible.id);
@@ -851,16 +898,166 @@ h1{font-size:34px}
     sections.forEach(s => observer.observe(s));
   }
 
-  function scrollToAnchor(hash, smooth) {
-    const key = (hash || "").replace(/^#/, "");
-    if (!key) return false;
-    const target = document.getElementById(key);
-    if (!target) return false;
-    scrollLockUntil = Date.now() + (smooth ? 700 : 150);
-    setActiveTab(key);
-    target.scrollIntoView({ behavior: smooth ? "smooth" : "auto", block: "start" });
+  // A hash is either a category key or a card slug.
+  function resolveHash(hash) {
+    let id = String(hash || "").replace(/^#/, "");
+    try { id = decodeURIComponent(id); } catch (_) {}
+    if (!id) return null;
+    const cats = appData.categories || [];
+    const cat = cats.find(c => c.key === id);
+    const owner = cat || cats.find(c => (c.tools || []).some(tool => tool.slug === id));
+    const el = owner && document.getElementById(id);
+    return el ? { key: owner.key, el, slug: cat ? "" : id } : null;
+  }
+
+  function paintTarget() {
+    listEl.querySelectorAll(".card").forEach(c => c.classList.toggle("is-target", c.id === targetSlug));
+  }
+
+  function destinationY(el) {
+    const margin = parseFloat(getComputedStyle(el).scrollMarginTop) || 0;
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    return Math.max(0, Math.min(max, window.scrollY + el.getBoundingClientRect().top - margin));
+  }
+
+  function arrive() {
+    clearTimeout(holdTimer);
+    if (scrollState !== "moving") return;
+    scrollState = "arrived";
+    arrivedY = window.scrollY;
+  }
+
+  // Scroll ourselves; the observer stays muted until the visitor scrolls.
+  function scrollHeld(el, behavior) {
+    scrollState = "moving";
+    needSync = false;
+    heldEl = el;
+    clearTimeout(holdTimer);
+    holdTimer = setTimeout(arrive, 600); // no movement, or no scrollend support
+    el.scrollIntoView({ behavior, block: "start" });
+  }
+
+  function release() {
+    if (scrollState === "free") return;
+    clearTimeout(holdTimer);
+    scrollState = "free";
+    needSync = true;
+  }
+
+  function syncTab() {
+    const first = Array.from(listEl.querySelectorAll(".cat-sec")).find(s => {
+      const r = s.getBoundingClientRect();
+      return r.bottom > 70 && r.top < window.innerHeight * 0.45;
+    });
+    if (first && first.id !== activeKey) setActiveTab(first.id);
+  }
+
+  // Keep a highlighted card in place when the page is re-rendered or reflows.
+  function realign() {
+    if (!targetSlug || scrollState === "free") return;
+    const el = document.getElementById(targetSlug);
+    if (el) scrollHeld(el, "instant");
+  }
+
+  function goToHash(hash, smooth) {
+    const found = resolveHash(hash);
+    targetSlug = found ? found.slug : "";
+    pendingHash = found ? "" : hash;
+    paintTarget();
+    if (!found) return false;
+    setActiveTab(found.key);
+    scrollHeld(found.el, smooth ? "smooth" : "instant");
     return true;
   }
+
+  window.addEventListener("scroll", () => {
+    if (scrollState === "moving") {
+      clearTimeout(holdTimer);
+      holdTimer = setTimeout(arrive, 250);
+      return;
+    }
+    if (scrollState === "arrived") {
+      if (Math.abs(window.scrollY - arrivedY) < 3) return;
+      release();
+    }
+    if (needSync) {
+      needSync = false;
+      syncTab();
+    }
+  }, { passive: true });
+
+  window.addEventListener("scrollend", () => {
+    if (scrollState === "moving" && heldEl.isConnected && Math.abs(window.scrollY - destinationY(heldEl)) < 3) arrive();
+  });
+
+  let touchX = 0;
+  let touchY = 0;
+  window.addEventListener("touchstart", e => {
+    touchX = e.touches[0].clientX;
+    touchY = e.touches[0].clientY;
+  }, { passive: true });
+  window.addEventListener("touchmove", e => {
+    if (Math.abs(e.touches[0].clientX - touchX) + Math.abs(e.touches[0].clientY - touchY) > 10) release();
+  }, { passive: true });
+  window.addEventListener("wheel", release, { passive: true });
+  window.addEventListener("keydown", e => {
+    if (["ArrowUp", "ArrowDown", "PageUp", "PageDown", "Home", "End", " "].includes(e.key) && !(e.key === " " && e.target.closest("button"))) release();
+  });
+
+  function copyWithTextarea(text) {
+    const area = document.createElement("textarea");
+    area.value = text;
+    area.setAttribute("readonly", "");
+    area.style.cssText = "position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;font-size:16px";
+    document.body.appendChild(area);
+    let ok = false;
+    try {
+      area.focus({ preventScroll: true });
+      area.select();
+      area.setSelectionRange(0, text.length);
+      ok = document.execCommand("copy");
+    } catch (_) {}
+    area.remove();
+    return ok;
+  }
+
+  function showCopied(slug) {
+    const card = document.getElementById(slug);
+    const btn = card && card.querySelector(".copy-btn");
+    if (!btn) return;
+    btn.classList.add("done");
+    document.getElementById("copyStatus").textContent = UI[lang].copied;
+    clearTimeout(btn.doneTimer);
+    btn.doneTimer = setTimeout(() => {
+      btn.classList.remove("done");
+      document.getElementById("copyStatus").textContent = "";
+    }, 2000);
+  }
+
+  function copyLink(btn) {
+    const slug = btn.dataset.slug;
+    const base = location.protocol === "file:" ? LIVE_URL : location.origin + location.pathname.replace(/index\.html$/, "");
+    const url = base + "#" + slug;
+    const fallback = () => {
+      const ok = copyWithTextarea(url);
+      btn.focus({ preventScroll: true });
+      if (ok) showCopied(slug);
+      else window.prompt(UI[lang].copy, url);
+    };
+    if (!navigator.clipboard || !navigator.clipboard.writeText) return fallback();
+    try {
+      navigator.clipboard.writeText(url).then(() => showCopied(slug), fallback);
+    } catch (_) {
+      fallback();
+    }
+  }
+
+  listEl.addEventListener("click", e => {
+    const btn = e.target.closest(".copy-btn");
+    if (!btn) return;
+    e.preventDefault();
+    copyLink(btn);
+  });
 
   tabsEl.addEventListener("click", e => {
     const tab = e.target.closest(".tab");
@@ -869,11 +1066,11 @@ h1{font-size:34px}
     const key = tab.dataset.key;
     if (!key) return;
     try { history.replaceState(null, "", "#" + key); } catch (_) { location.hash = key; }
-    scrollToAnchor(key, true);
+    goToHash(key, true);
   });
 
   window.addEventListener("hashchange", () => {
-    scrollToAnchor(location.hash, true);
+    goToHash(location.hash, true);
   });
 
   langToggle.addEventListener("click", () => {
@@ -882,16 +1079,18 @@ h1{font-size:34px}
     applyStaticUI();
     renderCatalog();
     setActiveTab(activeKey, true);
+    realign();
   });
 
   applyStaticUI();
   renderCatalog();
 
-  if (location.hash) {
-    scrollToAnchor(location.hash, false);
-  } else {
+  if (!(location.hash && goToHash(location.hash, false))) {
     setActiveTab(activeKey, false);
   }
+  // Late fonts can change card heights above the target.
+  window.addEventListener("load", realign);
+  if (document.fonts) document.fonts.ready.then(realign);
 
   if (location.protocol !== "file:") {
     fetch("data.json")
@@ -901,6 +1100,8 @@ h1{font-size:34px}
           appData = fresh;
           renderCatalog();
           setActiveTab(activeKey, false);
+          if (pendingHash && pendingHash === location.hash) goToHash(location.hash, false);
+          else realign();
         }
       })
       .catch(() => {});
